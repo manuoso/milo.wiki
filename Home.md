@@ -10,7 +10,7 @@ This library is not tested in DJI Tello EDU version, only normal.
 
 * [OpenCV](https://opencv.org/) - Open Source Computer Vision Library.
 
-* [H264 decoder](https://github.com/manuoso/milo/tree/main/third_party/h264decoder). For Python, install this library found in third party folder.
+* [H264 decoder](https://github.com/manuoso/milo/tree/main/third_party/h264decoder) - For Python, install this library found in third party folder.
 
 ## Documentation
 
